@@ -133,8 +133,6 @@ code {
 .site-nav a:active { transform: scale(.96); }
 
 /* ---------- Hero ---------- */
-.hero { border-bottom: 1px solid rgba(255,255,255,.1); }
-
 .hero-inner { padding: 76px 20px 64px; text-align: center; }
 
 .hero-kicker {
@@ -212,10 +210,8 @@ code {
 
 .btn-sm { padding: 6px 16px; font-size: 13px; }
 
-/* ---------- 章节（玻璃块） ---------- */
+/* ---------- 章节 ---------- */
 .section { padding: 56px 0; }
-
-.section-alt { background: rgba(255,255,255,.03); border-top: 1px solid rgba(255,255,255,.08); border-bottom: 1px solid rgba(255,255,255,.08); }
 
 .section-title {
   font-size: 24px;
@@ -388,7 +384,6 @@ code {
 
 /* ---------- 页脚 ---------- */
 .site-footer {
-  border-top: 1px solid rgba(255,255,255,.1);
   padding: 28px 0;
   text-align: center;
   color: #7d8aa5;
